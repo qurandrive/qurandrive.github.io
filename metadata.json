@@ -1,0 +1,6 @@
+{
+  "name": "Quran Drive — Official Portal & Support",
+  "description": "Official landing page, Help & Support Center, Privacy Policy, and Account Deletion portal for Quran Drive (quran-drive.ai.studio) across Web, iOS, and Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
