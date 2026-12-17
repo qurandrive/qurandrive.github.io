@@ -98,7 +98,7 @@ export function Hero({ themeMode, onToggleTheme }: HeroProps) {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
           <div className="lg:col-span-7 relative rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 bg-slate-900 min-h-[280px] sm:min-h-[380px]">
             <ResilientImage
-              src="/src/assets/images/qurandrive_morning_commute_1797511875968.jpg"
+              src="./src/assets/images/qurandrive_morning_commute_1797511875968.jpg"
               alt="Morning coastal drive inside an electric vehicle cabin with a calm emerald audio display"
               fallbackTitle="QuranDrive Hands-Free Commute"
               className="w-full h-full object-cover"

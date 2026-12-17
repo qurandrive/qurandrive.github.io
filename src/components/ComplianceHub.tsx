@@ -649,7 +649,7 @@ export function ComplianceHub({ activeTab, onSelectTab }: ComplianceHubProps) {
                   </p>
                 </div>
                 <a
-                  href="/qurandrive-website.html"
+                  href="./qurandrive-website.html"
                   download="index.html"
                   className="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold text-white bg-emerald-600 hover:bg-emerald-500 rounded-xl transition-colors whitespace-nowrap shrink-0"
                 >

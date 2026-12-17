@@ -113,7 +113,7 @@ export function Capabilities() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
             <div className="lg:col-span-6 rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 bg-slate-900 min-h-[280px]">
               <ResilientImage
-                src="/src/assets/images/qurandrive_carplay_controls_1797511875262.jpg"
+                src="./src/assets/images/qurandrive_carplay_controls_1797511875262.jpg"
                 alt="Steering wheel multimedia controls in front of an obsidian car head-unit display showing green audio waveforms"
                 fallbackTitle="CarPlay & Steering Controls"
                 className="w-full h-full object-cover"
