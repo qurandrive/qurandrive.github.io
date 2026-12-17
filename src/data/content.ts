@@ -34,7 +34,7 @@ export interface ReciterItem {
   recommended?: boolean;
 }
 
-export const SUPPORT_EMAIL = 'ahmedgs2009@gmail.com';
+export const SUPPORT_EMAIL = 'solimanonchip@gmail.com';
 export const APP_WEB_URL = 'https://quran-drive.ai.studio/';
 
 export const APP_METRICS = [
