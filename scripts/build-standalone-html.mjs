@@ -80,6 +80,7 @@ const rootOut = path.join(rootDir, 'qurandrive-github-pages.html');
 
 fs.writeFileSync(publicOut, standaloneHtml, 'utf8');
 fs.writeFileSync(docsOut, standaloneHtml, 'utf8');
+fs.writeFileSync(path.join(docsDir, '.nojekyll'), '', 'utf8');
 fs.writeFileSync(rootOut, standaloneHtml, 'utf8');
 
 const sizeKb = (Buffer.byteLength(standaloneHtml, 'utf8') / 1024).toFixed(1);
